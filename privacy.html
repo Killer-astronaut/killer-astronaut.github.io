@@ -122,7 +122,7 @@
     <p class="last-updated">Last updated August 2026</p>
     <p class="subtitle">Plain privacy for a local-first AI app.</p>
     <div class="short-version">
-        <strong>The short version:</strong> Lokei does not collect conversations, files, prompts, attachments, analytics, advertising identifiers, or tracking data. Your chat history, settings, presets, project context, and memory are stored locally on your device. When you send a message, it goes only to the AI backend you have selected — Apple Intelligence on-device, a local model server you run, or a remote provider you configure. Lokei does not operate a relay server and does not receive a copy of your data.
+        <strong>The short version:</strong> Lokei does not collect conversations, files, prompts, attachments, analytics, advertising identifiers, or tracking data. Your chat history, settings, presets, project context, and memory are stored locally on your device. When you send a message, it goes to the AI backend you have selected: Apple Intelligence on your device, a model server you run, a Lokei machine you paired (your own, or one someone lent you), or a remote provider you configure. A few features also send data when you use them: web search and web fetch on the Mac, which ask before each use by default; document search, if you set it to use Ollama; and iCloud sync, which keeps encrypted copies in your own iCloud. Lokei does not operate a relay server and does not receive a copy of your data.
     </div>
 </section>
 
@@ -158,7 +158,7 @@
 
     <div class="policy-section">
         <h2>3. Local Data Stored on Your Device</h2>
-        <p>Lokei stores certain data locally on your device to provide its features. This data stays on your device unless you explicitly send a message to an AI backend:</p>
+        <p>Lokei stores certain data locally on your device to provide its features. This data stays on your device unless you send a message to an AI backend, use a web tool or Ollama document search, or turn on iCloud sync:</p>
         <ul>
             <li><strong>Chat history</strong> — conversations are saved locally with smart titles for easy browsing</li>
             <li><strong>Settings and preferences</strong> — your backend choice, theme, and app configuration</li>
@@ -170,7 +170,7 @@
 
     <div class="policy-section">
         <h2>4. When Data Leaves Your Device</h2>
-        <p>Data only leaves your device when you send a message, and only to the AI backend you have selected:</p>
+        <p>When you send a message, it goes to the AI backend you have selected:</p>
         <ul>
             <li><strong>Apple Intelligence</strong> — requests are processed on-device or through Apple's Private Cloud Compute infrastructure. Apple's system-level privacy behavior applies; see <a href="https://www.apple.com/privacy/">Apple's privacy policy</a> for details.</li>
             <li><strong>Ollama, LM Studio, or local server</strong> — prompts and any attachments are sent to the server address you configure, typically running on your own Mac or local network.</li>
@@ -221,7 +221,7 @@
         <p>For local data stored on your device:</p>
         <ul>
             <li>You can delete individual conversations, project context, and presets from within the app at any time</li>
-            <li>Uninstalling Lokei removes all local app data from your device</li>
+            <li>Uninstalling Lokei removes its local app data from your device; keys kept in the Keychain and copies in your iCloud may remain</li>
             <li>If you have enabled iCloud sync, you can remove synced Lokei data through your device's iCloud storage settings (Settings → [Your Name] → iCloud → Manage Storage)</li>
         </ul>
     </div>
