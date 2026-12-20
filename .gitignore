@@ -1,0 +1,14 @@
+.DS_Store
+
+# Local secrets/config
+.env
+.env.*
+*.p8
+*.p12
+*.cer
+*.pem
+*.key
+*.jks
+*.keystore
+AuthKey_*.p8
+Secrets.plist
