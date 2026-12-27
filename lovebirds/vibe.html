@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101116">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <title>A vibe for you - LoveBirds</title>
+    <meta name="description" content="Someone sent you a vibe with LoveBirds.">
+    <meta property="og:title" content="A vibe for you">
+    <meta property="og:description" content="Sent with LoveBirds.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://getlokei.com/lovebirds/assets/lovebirds-icon.png">
+    <link rel="icon" type="image/png" href="assets/lovebirds-icon.png">
+    <link rel="stylesheet" href="../project-pages.css">
+    <style>
+        .vibe { min-height: 60svh; display: grid; place-content: center; justify-items: center; text-align: center; gap: 16px; }
+        .vibe-emoji { font-size: 120px; line-height: 1.1; }
+        .vibe h1 { margin: 0; font-size: clamp(32px, 7vw, 56px); letter-spacing: -.03em; overflow-wrap: anywhere; }
+        .vibe [hidden] { display: none; }
+        .vibe p { margin: 0; max-width: 44ch; color: var(--muted); }
+    </style>
+</head>
+<body class="project-lovebirds">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Primary navigation"><div class="nav-inner"><a class="brand" href="./"><img src="assets/lovebirds-icon.png" alt=""><span>LoveBirds</span></a><div class="nav-links"><a href="./">Product</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></div></nav>
+<main class="section vibe" id="main">
+    <div class="vibe-emoji" id="emoji" aria-hidden="true">💌</div>
+    <h1 id="title">A LoveBirds link</h1>
+    <p id="detail">Someone who uses LoveBirds sends vibes with links like this one. This link doesn't have a vibe in it.</p>
+    <a class="button button-primary" id="open" hidden>Open in LoveBirds</a>
+    <p>LoveBirds is an iPhone app in development. The vibe is in the link itself: this page shows it on your device, and the website isn't told which one it is.</p>
+</main>
+<footer><div class="footer-inner"><span>© 2026 LoveBirds</span><div class="footer-links"><a href="./">Product</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></div></footer>
+<script src="vibe.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# GitHub Pages leaves out folders that start with a dot unless they're named
+# here. This one tells iPhones that LoveBirds opens its own links.
+include: [".well-known"]

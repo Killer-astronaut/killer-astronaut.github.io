@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["77YJKHU9JT.com.lokei.lovebirds"],
+        "components": [
+          { "/": "/lovebirds/vibe.html", "comment": "A vibe sent from LoveBirds" }
+        ]
+      }
+    ]
+  }
+}
