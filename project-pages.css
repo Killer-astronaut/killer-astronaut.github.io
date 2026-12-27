@@ -16,6 +16,7 @@ body.project-parlor { --accent: #70e0d4; --accent-2: #ffd26a; --accent-3: #ff806
 body.project-lumen { --accent: #ffb057; --accent-2: #7bdcff; --accent-3: #f56f8f; }
 body.project-lovebirds { --accent: #ff8fc7; --accent-2: #ffd36f; --accent-3: #8ed7ff; }
 body.project-beats { --accent: #7ee787; --accent-2: #7dcfff; --accent-3: #f6c177; }
+body.project-stitchframe { --accent: #e08a63; --accent-2: #f3d9a4; --accent-3: #c9704d; }
 body.project-hub { --accent: #8ed7ff; --accent-2: #ffd36f; --accent-3: #ff8fc7; }
 
 * { box-sizing: border-box; }
